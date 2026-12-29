@@ -1,0 +1,6 @@
+ipopt
+max_iterations=10
+logger=SILENT
+hessian_model=exact
+time_limit=1.5
+print_solution=true

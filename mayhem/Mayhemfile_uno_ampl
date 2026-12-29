@@ -1,0 +1,10 @@
+project: savantenvs/Uno
+target: uno_ampl
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uno_ampl/testsuite
+cmds:
+  - cmd: /mayhem/uno_ampl @@ logger=SILENT max_iterations=10
+    filepath: input.nl
+    afl: true
+    timeout: 10

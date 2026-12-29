@@ -1,0 +1,4 @@
+filtersqp
+globalization_mechanism=TR
+constraint_relaxation_strategy=l1_relaxation
+linear_solver=MUMPS

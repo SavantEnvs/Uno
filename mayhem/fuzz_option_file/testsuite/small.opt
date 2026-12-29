@@ -1,0 +1,3 @@
+max_iterations 5
+logger "SILENT"
+filter_beta 0.99 # comment

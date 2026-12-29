@@ -1,0 +1,4 @@
+funnelsqp
+max_iterations=x
+bogus=1
+no_delimiter
